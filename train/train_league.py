@@ -86,7 +86,7 @@ def parse_args():
     # League parameters
     parser.add_argument("--selfplay-ratio", type=float, default=0.2,
                         help="Fraction of games that are self-play")
-    parser.add_argument("--archive-threshold", type=float, default=0.8,
+    parser.add_argument("--archive-threshold", type=float, default=0.9,
                         help="Win rate threshold to archive a new policy")
     parser.add_argument("--archive-interval", type=int, default=10,
                         help="Minimum updates between archiving policies")
