@@ -205,9 +205,21 @@ MADRONA_MWGPU_KERNEL_CACHE=/tmp/gomoku_cache python train_league.py --cuda
 ### run webgame
 <br>
 
+model priority:
+- 'interval_\*.pkl' -> 'league_\*.pkl'
+- choose the latest one
+<br>
+
 ```
 cd webgame
 python server.py
+```
+<br>
+
+to choose a specific model:
+
+```
+python server.py --model-path ../train/gomoku_league_output/models/league_1000.pkl
 ```
 <br><br>
 
