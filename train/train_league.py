@@ -66,7 +66,7 @@ def parse_args():
                         help="Anneal learning rate over training")
     parser.add_argument("--gamma", type=float, default=0.99,
                         help="Discount factor")
-    parser.add_argument("--gae-lambda", type=float, default=0.99,
+    parser.add_argument("--gae-lambda", type=float, default=0.999,
                         help="GAE lambda")
     parser.add_argument("--num-minibatches", type=int, default=4,
                         help="Number of minibatches for PPO")
